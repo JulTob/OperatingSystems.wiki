@@ -14,6 +14,31 @@ _Operating system_: is _software_ that
 Provide an **environment** for application programs to run.    
 _**Interface**_ to the computer system it provides to the human user.   
 
+##### Resource Allocator (manager)
+##### Control program
+##### + Program running **ALL TIME** in the computer (**Kernel**)
+#####        ++   System Programs (in Main Memory)
+#####        ++   Application programs
+#####        ++   Middleware
+
+
+```
+>> Read-Only Memory (ROM) / Firmware 
+>> Bootstrap Program
+>> Locate and load KERNEL 
+>> System Processes/Daemons 
+>> System Booted (Expects an event)`
+```
+
+### Event>> Interrupt (HW V SW) 
+`    HW >> CPU`
+
+`SW >> System Call (Monitor Call) >> CPU`
+
+### CPU>> Interrupt Vector [Addresses]
+
+
+
 ***
 
 # Ω Hardware:
@@ -39,4 +64,4 @@ _**Interface**_ to the computer system it provides to the human user.
 
 
 
-# ࿊࿋࿌࿇࿅
+# ࿊࿋࿌
