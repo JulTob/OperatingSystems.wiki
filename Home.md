@@ -5,7 +5,7 @@
 ### Sistemas Operativos:
 Programa que maneja el **HardWare** de la Computadora.
 
-### `User>>SO>>Computer`
+### `User >> SO >> Computer`
 
 #####     Convenient/Efficient 
 #####     “Computer-Government”: Provides an environment for apps to run on. 
