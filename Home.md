@@ -3,7 +3,15 @@
 ## Concepts Summary
 
 ### Sistemas Operativos:
-Programa que maneja el **HardWare** de la Computadora.
+Programa que maneja el **HardWare** de la Computadora.  
+> The primary purpose of an operating system is to facilitate
+> easy, efficient, fair, orderly, and secure use of the computer's resources
+
+> There are two ways to view an operating system: top-down and bottom-up.
+
+> In the bottom-up view, an operating system can be viewed as a software that allocates and deallocates system resources (hardware and software) in an efficient, fair, orderly, and secure manner.
+
+> In the top-down view an operating system can be viewed as a piece of software that isolates you from the complications of hardware resources.
 
 ### `User >> SO >> Computer`
 
@@ -30,13 +38,20 @@ _**Interface**_ to the computer system it provides to the human user.
 >> System Booted (Expects an event)`
 ```
 
-### Event>> Interrupt (HW V SW) 
+#### Event>> Interrupt (HW V SW) 
 `    HW >> CPU`
 
 `SW >> System Call (Monitor Call) >> CPU`
 
-### CPU>> Interrupt Vector [Addresses]
+#### CPU>> Interrupt Vector [Addresses]
 
+## Services
+•  Execution of a program  
+• Input and output operations performed by programs  
+• Communication between processes  
+• Error detection and reporting  
+• Manipulation of all types of files  
+• Management of users and security  
 
 
 ***
