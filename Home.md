@@ -18,9 +18,9 @@ _**Interface**_ to the computer system it provides to the human user.
 > Resource Allocator (manager)
 > Control program
 > + Program running **ALL TIME** in the computer (**Kernel**)  
->  * *   System Programs (in Main Memory)  
->  * *    Application programs  
->  * *   Middleware  
+>   *   System Programs (in Main Memory)  
+>   *   Application programs  
+>   *   Middleware  
 
 
 ```
