@@ -3,14 +3,14 @@
 ## Concepts Summary
 
 # ۞ Sistemas Operativos:
-Programa que maneja el **HardWare** de la Computadora.  
+Programa que maneja los **Recursos** de la Computadora.  
 
 ### `🙎User🙍 >> ۞SO۞ >> 💻Computer💻`
 
 #####     Convenient/Efficient 
 #####     “Computer-Government”: Provides an environment for apps to run on. 
 _Operating system_: is _software_ that  
-**Manages** the computer _**hardware**_.   
+**Manages** the computer _**hardware & resources**_.   
 Provide an **environment** for application programs to run.    
 _**Interface**_ to the computer system it provides to the human user.   
 
