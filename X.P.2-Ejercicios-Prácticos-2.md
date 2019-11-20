@@ -189,3 +189,32 @@ timepo medio de espera:
 /4
 = 8 ut
 ```
+tiempo medio de respuesta
+```math
+8 + 10 + 17 + 22 
+/4
+= 14.25 ut
+```
+
+
+###### 2) Planificación ciclica
+```csv
+CPU time 
+t=     || 0     | 2     |  4    | 6     | 8     | 10    | 12    | 14    | 16    | 17    | 19    | 21    | 22 | [ut]
+======================================
+P(t)   || p1(6) | p2(3) | p3(0) | p4(5) | p1(4) | p2(1) | p4(3) | p1(2) | p2(0) | p4(1) | p1(0) | p4(0) | .
+
+```
+timepo medio de espera:
+```math
+ ( 13 + 12 + 4 + 15) 
+/4
+= 11 ut
+
+```
+tiempo medio de respuesta
+```math
+21 + 17 + 6 + 22 
+/4
+= 16 ut
+```
