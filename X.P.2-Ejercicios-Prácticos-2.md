@@ -218,3 +218,27 @@ tiempo medio de respuesta
 /4
 = 16 ut
 ```
+
+##### FIFO:
+```csv
+CPU time 
+t=   || 0  | 8  | 13 | 15 | 22 | [ut]
+======================================
+Exec || p1 | p2 | p3 | p4 | .
+
+```
+timepo medio de espera:
+```math
+0 + 8 + 13 + 15 
+/4
+= 9 ut
+```
+tiempo medio de respuesta
+```math
+8 + 13 + 15 + 22 
+/4
+= 14.5 ut
+```
+
+
+
