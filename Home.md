@@ -1,9 +1,6 @@
 # **۞ Operating Systems**
-
-## Concepts Summary
-
-# ۞ Sistemas Operativos:
-Programa que maneja los **Recursos** de la Computadora.  
+> #  ۞ Sistemas Operativos:
+> Programa que maneja los **Recursos** de la Computadora.  
 
 ### `🙎User🙍 >> ۞SO۞ >> 💻Computer💻`
 
