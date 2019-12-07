@@ -7,8 +7,10 @@ Programa que maneja los **Recursos** de la Computadora.
 
 ### `🙎User🙍 >> ۞SO۞ >> 💻Computer💻`
 
-#####     Convenient/Efficient 
-#####     “Computer-Government”: Provides an environment for apps to run on. 
+Convenient/Efficient 
+
+“Computer-Government”: Provides an environment for apps to run on. 
+
 _Operating system_: is _software_ that  
 **Manages** the computer _**hardware & resources**_.   
 Provide an **environment** for application programs to run.    
