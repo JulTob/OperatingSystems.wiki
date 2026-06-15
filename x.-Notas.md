@@ -63,6 +63,17 @@ Operating system: is ***software*** that
 
 # ***Storage Structure*** 
 
+```mermaid
+sequenceDiagram
+    participant Alice as Main Memory
+    participant John as Secondary Memory
+    participant Bob as External Disk
+    Alice->>+John: Cheaper
+    John->>+Bob: Cheaper
+    Bob-->>-John: Faster
+    John-->>-Alice: Faster
+```
+
 CPU loads from Memory.   
 All programs must be stored in memory.  
 General purpose computers run from rewritable memory (main memory)(**Random Access Momory / RAM**)	  
@@ -476,6 +487,37 @@ Users access control
 
 - Storage System >> Copied ->> Faster Storage [Caché]
 
+```mermaid
+flowchart TD
+%% Nodes
+A["Call From Memory"]:::red
+B{"In Caché<br>?"}:::orange
+C@{ shape: docs, label: "Memory" }
+C:::blue
+D@{ shape: paper-tape, label: "To caché" }
+D:::purple
+E("Return"):::green
+E@{ shape: lean-l}
+
+%% Edges
+A --> B 
+B -->|Yes| E
+B -->|No| C
+C --> D
+D --> E
+
+
+%% Styling
+classDef red fill:#FF8888,stroke:#880000,stroke-width:2px;
+classDef green fill:#B2DFDB,stroke:#00897B,stroke-width:2px;
+classDef orange fill:#FFE0B2,stroke:#FB8C00,stroke-width:2px;
+classDef blue fill:#BBDEFB,stroke:#1976D2,stroke-width:2px;
+classDef yellow fill:#FFF9C4,stroke:#FBC02D,stroke-width:2px;
+classDef pink fill:#F8BBD0,stroke:#C2185B,stroke-width:2px;
+classDef purple fill:#E1BEE7,stroke:#8E24AA,stroke-width:2px;
+```
+
+
 Index register
 
 ### **Cache Management**  
@@ -543,8 +585,100 @@ Systems with concurrent execution of multiple processes
   * Parent-->Child  
   * General / binary tree
 
+```mermaid
+flowchart LR
+ subgraph s1["Singly"]
+        B["B"]
+        A["A"]
+        C["C"]
+  end
+ subgraph s2["Doubly"]
+        B2["B"]
+        A2["A"]
+        C2["C"]
+  end
+ subgraph s3["Circularly"]
+        B3["B"]
+        A3["A"]
+        C3["C"]
+  end
+ subgraph s4["Trees"]
+        B4["B"]
+        A4["A"]
+        C4["C"]
+  end
+    A --> B
+    B --> C
+    A2 <--> B2
+    B2 <--> C2
+    A3 --> B3
+    B3 --> C3
+    C3 --> A3
+    A4 --> B4 & C4
+    s1 -.- s2
+    s2 -.- s3
+    s3 -.- s4
+
+    A@{ shape: notch-pent}
+    B@{ shape: notch-pent}
+    C@{ shape: notch-pent}
+    A2@{ shape: notch-pent}
+    B2@{ shape: notch-pent}
+    C2@{ shape: notch-pent}
+    A3@{ shape: notch-pent}
+    B3@{ shape: notch-pent}
+    C3@{ shape: notch-pent}
+    A4@{ shape: notch-pent}
+    B4@{ shape: notch-pent}
+    C4@{ shape: notch-pent}
+     A:::green
+     B:::green
+     C:::green
+     A2:::green
+     B2:::green
+     C2:::green
+     A3:::green
+     B3:::green
+     C3:::green
+     A4:::green
+     B4:::green
+     C4:::green
+     A:::text
+     B:::text
+     C:::text
+     A2:::text
+     B2:::text
+     C2:::text
+     A3:::text
+     B3:::text
+     C3:::text
+     A4:::text
+     B4:::text
+     C4:::text
+
+    classDef red fill:#FF8888,stroke:#880000,stroke-width:2px
+    classDef green fill:#B2DFDB,stroke:#00897B,stroke-width:2px
+    classDef orange fill:#FFE0B2,stroke:#FB8C00,stroke-width:2px
+    classDef blue fill:#BBDEFB,stroke:#1976D2,stroke-width:2px
+    classDef yellow fill:#FFF9C4,stroke:#FBC02D,stroke-width:2px
+    classDef pink fill:#F8BBD0,stroke:#C2185B,stroke-width:2px
+    classDef purple fill:#E1BEE7,stroke:#8E24AA,stroke-width:2px
+    classDef text color:#424242
+
+```
+
 #### **Hash Functions** 
 
+```mermaid
+flowchart RL
+    Data@{ shape: diamond, label: "Data"}
+    Hash@{ shape: odd, label: "Hashing"}
+    Num@{ shape: hex, label: "Number"}
+
+    Data --> Hash --> Num
+
+
+```
 * Simplifies Search in trees  
 * Can be an index  
 * Two results can come from different inputs: Hash Collision  
