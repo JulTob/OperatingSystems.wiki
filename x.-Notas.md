@@ -26,7 +26,7 @@ Operating system: is ***software*** that
 - Memoria  
 - Input/Output devices (**I/O**)
 
-### **User View:** {#user-view:}
+### **User View:**  
 - **PC**: 
   - **Ease Of Use**  
   - +performance  
@@ -42,7 +42,7 @@ Operating system: is ***software*** that
 
 ### **System View:** 
 
-####  **OS :**  {#os-:}
+####  **OS :**  
 - Resource Allocator (manager)  
 - Control program  
 - +Program running **ALL TIME** in the computer (**Kernel**)  
