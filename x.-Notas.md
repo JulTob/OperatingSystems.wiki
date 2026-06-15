@@ -987,36 +987,46 @@ Scope
 
 Derived Variables
 
-file-you.sh
+| file-you.sh |
+| :----------- |
+| #!/bin/sh 
+| *echo* What is your name? 
+| *read* MY\_NAME 
+| *echo* "Hello $MY\_NAME." 
+| *echo* "I will make a file for you, ${MY\_NAME}\_file" 
+| *touch* "${MY\_NAME}\_file" |
 
-| \#\!/bin/sh *echo* What is your name? *read* MY\_NAME *echo* "Hello $MY\_NAME." *echo* "I will make a file for you, ${MY\_NAME}\_file" *touch* "${MY\_NAME}\_file" |
+| #!/bin/sh 
 | :---- |
+| MY_MESSAGE="Hello World" 
+| *echo* $MY_MESSAGE  |
 
-| \#\!/bin/sh MY\_MESSAGE="Hello World" *echo* $MY\_MESSAGE  |
+| #!/bin/sh 
 | :---- |
+| MY\_MESSAGE="Hello World" 
+| *echo* $MY_MESSAGE  |
 
-| \#\!/bin/sh MY\_MESSAGE="Hello World" *echo* $MY\_MESSAGE  |
+| #!/bin/sh 
 | :---- |
+| MY_MESSAGE="Hello World" 
+| *echo* $MY_MESSAGE  |
 
-| \#\!/bin/sh MY\_MESSAGE="Hello World" *echo* $MY\_MESSAGE  |
-| :---- |
-
-`[^]	‘...‘ ejecuta lo de dentro y sustituye por el resultado`  
-`[?]	’...’  ejecuta lo de dentro`    
-`[2]	“...” Literal pero interpreta $`  
-`` `ls` ejecuta los archivos de ls ``
+- `[^]	‘...‘ ejecuta lo de dentro y sustituye por el resultado`  
+- `[?]	’...’  ejecuta lo de dentro`    
+- `[2]	“...” Literal pero interpreta $`  
+- `` `ls` ejecuta los archivos de ls ``
 
 ## ***Compilation and Codes:***
 
-#### **`gcc -o holamundo holamundo.c`** {#gcc--o-holamundo-holamundo.c}
-
-`System Calls library:`   
-**`libc`**
-
-`Data Structures :`  
-	`Listas`  
-	`include file  <linux/list.h>`  
-		**`kfifo`** `is a queue defined in kfifo.c`  
-	`Arboles`  
-	`balanced binary search tree: Red-black trees`  
-	`include file  <linux/rbtree.h>`
+| **`gcc -o holamundo holamundo.c`** {#gcc--o-holamundo-holamundo.c}
+|----|
+| `System Calls library:`   
+| **`libc`**
+| 
+| `Data Structures :`  
+| 	`Listas`  
+| 	`include file  <linux/list.h>`  
+| 		**`kfifo`** `is a queue defined in kfifo.c`  
+| 	`Arboles`  
+| 	`balanced binary search tree: Red-black trees`  
+| 	`include file  <linux/rbtree.h>`
